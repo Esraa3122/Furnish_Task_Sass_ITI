@@ -1,0 +1,44 @@
+@mixin responsive ($break-point){
+    @if $break-point == "sm"{
+        @media (max-width:767px){
+            @content
+        }
+    }@else if $break-point == "md"{
+        @media (max-width:991px){
+            @content
+        }
+    }
+}
+
+@mixin flex($justify : center, $items : center, $dir : row, $wrap : nowrap , $gap : 0){
+    display: flex;
+    justify-content: $justify;
+    align-items: $items;
+    flex-direction: $dir;
+    flex-wrap: $wrap;
+    gap: $gap;
+}
+
+@mixin grid($column , $row , $gap : 0){
+    display: grid;
+    grid-template-columns: $column;
+    grid-auto-rows: $row;
+    gap:$gap ;
+}
+
+@mixin bgImg($src, $size : cover, $position : center, $repeat : no-repeat){
+    background-image: $src;
+    background-size: $size;
+    background-position: $position;
+    background-repeat: $repeat;
+}
+
+@mixin card-style($width , $hight , $color, $padding){
+    
+}
+
+@mixin font {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+

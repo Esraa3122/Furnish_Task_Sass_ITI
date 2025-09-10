@@ -1,0 +1,16 @@
+header{
+    width: 100%;
+    padding: 3.5%  7%;
+    position: absolute;
+    top: 0;
+    z-index: 20;
+    @include flex(space-between, center);
+    .logo{
+        width: 50%;
+    }
+    @include responsive("md"){
+        background-color: $colorTextButtonHome;
+        color: #FFF;
+    }
+}
+

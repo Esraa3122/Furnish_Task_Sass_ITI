@@ -1,0 +1,68 @@
+nav {
+        width: 50%;
+        text-align: right;
+        ul{
+            width: 100%;
+            list-style: none;
+            @include flex(space-evenly);
+            @include responsive("md"){
+                display: none;
+                background-color: #FFF;
+                padding: 20px;
+                position: absolute;
+                left: 0;
+                top: 75px;
+                width: 100%;
+            }
+            li{
+                a{
+                    text-decoration: none;
+                    color: $colorLogo;
+                    @include responsive("md"){
+                        display: inline-block;
+                    }
+
+                &:focus{
+                    color: white;
+                }
+                @include responsive("md"){
+                color: $colorHeader;
+                font-weight: bold;
+                margin: 10px;
+                text-align: right;
+            }
+                }
+            }
+        }
+        .toggle-menu{
+            background: none;
+            border: none;
+            margin-top: 15px;
+            width: 30px;
+            cursor: pointer;
+            display: none;
+            
+            @include responsive("md"){
+                display: inline-block;
+            }
+            span{
+                display: block;
+                background-color: #FFF;
+                height: 4px;
+                margin-bottom: 4px;
+            }
+        }
+        .toggle-active {
+            display: block;
+        }
+        //  .toggle-menu.toggle-active:before{
+        //     content: '';
+        //     border-width: 10px;
+        //     border-style: solid;
+        //     background-color: transparent transparent #FFF transparent;
+        //     position: absolute;
+        //     bottom: -15px;
+        //     left: 10px;
+        //  }
+
+    }

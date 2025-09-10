@@ -1,0 +1,51 @@
+.vidio{
+    width: 100%;
+    height: 100vh;
+    @include bgImg(url(images/bg_4.jpg));
+    .vidio-container{
+        width: 50%;
+        margin-left: auto;
+        padding-top: 150px;
+        padding-right: 150px;
+        p{
+             color: $colorP;
+             margin-bottom: 10px;
+             font-size: map-get($font-size, "icon");
+        }
+        h2{
+            color: $colorHeader;
+            margin-bottom: 20px;
+            font-size: map-get($font-size, "header");
+            font-weight: map-get($font-weight, "medium" );
+            letter-spacing: $font-spacing;
+        }
+        .vidio-button{
+            margin-top: 10px;
+        }
+        .vid{
+            position: relative;
+            i{
+              font-size: map-get($font-size, "icon");
+              color: #FFF;  
+            }
+            span{
+            color: $colorVidio;
+            position: absolute;
+            font-weight: map-get($font-weight, "medium" );
+            letter-spacing: $font-spacing;
+            font-size: map-get($font-size, "icon");
+            cursor: pointer;
+            top: 50%;
+            left: 20%;
+
+            @include responsive("md"){
+            left: 23%;
+            }
+        }
+        }
+        @include responsive("md"){
+            padding: 60px;
+            width: 100%;
+    }
+    }
+}

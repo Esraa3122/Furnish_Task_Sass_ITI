@@ -1,0 +1,53 @@
+.home{
+    height: 100vh;
+    @include flex(space-between);
+    background-color: $colorHome;
+    position: relative;
+}
+.home-container{
+    width: 50%;
+    padding: 80px;
+    z-index: 2;
+    .home-header1{
+        color: $colorHeader;
+        margin-bottom: 10px;
+        font-size: map-get($font-size, "header");
+        font-weight: map-get($font-weight, "light" );
+        letter-spacing: $font-spacing;
+        @include responsive("md"){
+                margin-top: 30px;
+                font-size: map-get($font-size, "icon");
+                width: 300px;
+            }
+    }
+    .home-header2{
+        color: $colorHeader;
+        margin-bottom: 10px;
+        font-size: map-get($font-size, "header");
+        font-weight: map-get($font-weight, "bold" );
+        letter-spacing: $font-spacing;
+
+         @include responsive("md"){
+                font-size: map-get($font-size, "icon");
+                width: 300px;
+            }
+    }
+    .home-p{
+        width: 370px;
+        color: $colorP;
+        margin-bottom: 20px;
+        font-size: map-get($font-size, "small");
+        font-weight: map-get($font-weight, "light" );
+        line-height: 30px;
+        @include responsive("md"){
+                font-size: map-get($font-size, "small");
+            }
+    }
+
+}
+.img-home{
+    width: 50%;
+    height: 100%;
+    @include bgImg(url(images/bg_2.jpg));
+}
+

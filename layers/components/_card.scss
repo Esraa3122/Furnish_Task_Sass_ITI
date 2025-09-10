@@ -1,0 +1,83 @@
+.card1{
+    padding: 30px;
+    background-color: $colorCard1;
+    .card1-icon{
+            width: 70px;
+            height: 70px;
+            margin-bottom: 10px;
+            border-radius: map-get($borderRadius, "circle" );
+            font-size: map-get($font-size, "icon");
+            background-color: $colorIcon1;
+            color: whitesmoke;
+            text-align: center;
+            padding-top: 20px;
+        }
+   p{
+        color: $colorP;
+        margin: 10px 0;
+        line-height: 25px;
+    }
+}
+
+.card2{
+    padding: 30px;
+    background-color: $colorCard2;
+    .card2-icon{
+                width: 70px;
+                height: 70px;
+                margin-bottom: 10px;
+                border-radius: map-get($borderRadius, "circle" );
+                font-size: map-get($font-size, "icon");
+                background-color: $colorIcon2;
+                color: whitesmoke;
+                text-align: center;
+                padding-top: 20px;
+            }
+   p{
+        color: $colorP;
+        margin: 10px 0;
+        line-height: 25px;
+    }
+}
+
+.card3{
+    padding: 30px;
+    background-color: $colorCard3;
+    .card3-icon{
+                width: 70px;
+                height: 70px;
+                margin-bottom: 10px;
+                border-radius: map-get($borderRadius, "circle" );
+                font-size: map-get($font-size, "icon");
+                background-color: $colorIcon3;
+                color: whitesmoke;
+                text-align: center;
+                padding-top: 20px;
+            }
+    p{
+        color: $colorP;
+        margin: 10px 0;
+        line-height: 25px;
+    }
+}
+
+.card4{
+    padding: 30px;
+    background-color: $colorCard4;
+    .card4-icon{
+                width: 70px;
+                height: 70px;
+                margin-bottom: 10px;
+                border-radius: map-get($borderRadius, "circle" );
+                font-size: map-get($font-size, "icon");
+                background-color: $colorIcon4;
+                color: whitesmoke;
+                text-align: center;
+                padding-top: 20px;
+            }
+    p{
+        color: $colorP;
+        margin: 10px 0;
+        line-height: 25px;
+    }
+}

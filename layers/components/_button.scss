@@ -1,0 +1,26 @@
+.home-button {
+    width: 130px;
+    height: 50px;
+    border-radius: map-get($borderRadius, "redius");
+    color: $colorTextButtonHome;
+    background-color: $colorBotton;
+    border: none;
+    box-shadow: 0px 1px 6px $colorShadow;
+    font-weight: map-get($font-weight, "bold" );
+    cursor: pointer;
+}
+.home-button:hover{
+    box-shadow: none;
+}
+
+.vidio-button{
+    width: 80px;
+    height: 80px;
+    border-radius: map-get($borderRadius, "circle");
+    color: $colorTextButtonHome;
+    background-color: $colorVidio;
+    border: none;
+    box-shadow: 0px 1px 6px $colorShadow;
+    font-weight: map-get($font-weight, "bold" );
+    cursor: pointer;
+}

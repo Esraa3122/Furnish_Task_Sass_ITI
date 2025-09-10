@@ -1,0 +1,15 @@
+.hede{
+    text-align: center;
+    p{
+        margin-top: 100px;
+        color: $colorP;
+        margin-bottom: 10px;
+    }
+    h2{
+        color: $colorHeader;
+        margin-bottom: 100px;
+        font-size: map-get($font-size, "header");
+        font-weight: map-get($font-weight, "medium" );
+        letter-spacing: $font-spacing;
+    }
+}

@@ -1,0 +1,8 @@
+:root{
+    --primary-bg : red;
+    --large-font : 32px;
+}
+h1{
+    background-color: var(--primary-bg);
+    font-size: var(--large-font);
+}

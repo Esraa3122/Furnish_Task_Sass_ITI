@@ -1,0 +1,217 @@
+$bg-primary : #aaaaaa;
+$font-weight : (
+    "light" : 300,
+    "medium" : 400,
+    "bold" : 700
+);
+
+:root{
+    --primary-color : yellow;
+}
+
+h2{
+    color: var(--primary-color);
+    background-color: $bg-primary;
+    font-size: 32px;
+    font-weight: map-get($font-weight, "medium");
+}
+
+p{
+    $primary-color:#ccc !global;
+    color: $primary-color;
+}
+
+header{
+    width: 100%;
+    nav {
+        ul{
+            list-style: none;
+            li{
+                a{
+                    color: red;
+                    text-decoration: none;
+
+                &:hover{
+                    color: rgba(255, 68, 0, 0.658);
+                }
+                }
+            }
+        }
+    }
+}
+
+.div1, .div2{
+    p{
+        color: green;
+    }
+}
+
+h4{
+    font: {
+        weight: bold;
+        size: 32px;
+        family: sans;
+        style: italic
+    };
+    padding: {
+        top: 20px;
+        left: 15px ;
+        bottom: 20px;
+    };
+}
+
+.child{
+    background-color: aqua;
+    &.child1{
+        color: floralwhite;
+    }
+    &.child2{
+        font-size: 20px;
+    }
+}
+
+%flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div{
+    @extend %flex-center;
+    flex-direction: column;
+}
+
+%bg-image{
+    background-image: url(image1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero{
+    @extend %bg-image;
+}
+
+@mixin flex($justify : center, $items : center, $dir : row, $wrap : nowrap , $gap : 0){
+    display: flex;
+    justify-content: $justify;
+    align-items: $items;
+    flex-direction: $dir;
+    flex-wrap: $wrap;
+    gap: $gap;
+}
+
+.div4{
+    @include flex(space-between, center);
+    
+}
+
+.container{
+    @include flex()
+}
+
+$theme : "light" ;
+ @if $theme == "light" {
+    body {
+        background-color: #fff;
+        color: #000;
+    }
+ }@else if $theme == "dark"{
+    body{
+        background-color: #000;
+        color: #fff;
+    }
+ }
+
+@mixin responsive ($break-point){
+    @if $break-point == "sm"{
+        @media (max-width:767px){
+            @content
+        }
+    }@else if $break-point == "md"{
+        @media (max-width:991px){
+            @content
+        }
+    }
+}
+
+$break-points : (
+    "sm" : 767px,
+    "md" : 991px
+);
+@mixin responsive ($break-point){
+    $max-width : map-get($break-points, $break-point);
+        @media (max-width: $max-width){
+            @content
+        }
+}
+
+section{
+    width: 500px;
+    height: 500px;
+    @include responsive(sm){
+        width: 200px;
+        height: 200px;
+    }
+    @include responsive(md){
+        width: 400px;
+        height: 400px;
+    }
+}
+
+@function px-to-rem($px, $base:16){
+    @return #{$px/$base} rem
+};
+
+h4{
+    font-size: px-to-rem(40);
+}
+
+@for $i from 1 through 12 {
+    .width-#{$i} {
+        width: $i / 12 * 100px;
+    }
+}
+
+@keyframes move {
+    @for $i from 1 through 10 {
+        $red : random(225);
+        $green : random(225);
+        $blue : random(225);
+        #{$i * 10%} {
+            // transform: translate(#{$i * 100px});
+            background-color: rgb($red, $green, $blue);
+        }
+    }
+}
+
+$social : (
+    "facebook" : blue,
+    "youtube" : red,
+    "github" : black,
+);
+
+$colors : red , green , black;
+
+@each $product , $color in $social {
+    .#{$product} {
+        background-color: $color;
+    }
+}
+
+@each $color in $colors {
+    .text-#{$color}{
+        color: $color;
+    }
+    .bg-#{$color}{
+        background-color: $color;
+    }
+}
+
+$start : 1;
+@while $start <= 10 {
+    .width-#{$start}{
+        width: $start * 100px;
+    }
+    $start : $start +1
+}

@@ -1,0 +1,269 @@
+:root {
+  --primary-color: yellow;
+}
+
+h2 {
+  color: var(--primary-color);
+  background-color: #aaaaaa;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+p {
+  color: #ccc;
+}
+
+header {
+  width: 100%;
+}
+header nav ul {
+  list-style: none;
+}
+header nav ul li a {
+  color: red;
+  text-decoration: none;
+}
+header nav ul li a:hover {
+  color: rgba(255, 68, 0, 0.658);
+}
+
+.div1 p, .div2 p {
+  color: green;
+}
+
+h4 {
+  font-weight: bold;
+  font-size: 32px;
+  font-family: sans;
+  font-style: italic;
+  padding-top: 20px;
+  padding-left: 15px;
+  padding-bottom: 20px;
+}
+
+.child {
+  background-color: aqua;
+}
+.child.child1 {
+  color: floralwhite;
+}
+.child.child2 {
+  font-size: 20px;
+}
+
+div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div {
+  flex-direction: column;
+}
+
+.hero {
+  background-image: url(image1.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.div4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+
+body {
+  background-color: #fff;
+  color: #000;
+}
+
+section {
+  width: 500px;
+  height: 500px;
+}
+@media (max-width: 767px) {
+  section {
+    width: 200px;
+    height: 200px;
+  }
+}
+@media (max-width: 991px) {
+  section {
+    width: 400px;
+    height: 400px;
+  }
+}
+
+h4 {
+  font-size: 2.5 rem;
+}
+
+.width-1 {
+  width: 8.3333333333px;
+}
+
+.width-2 {
+  width: 16.6666666667px;
+}
+
+.width-3 {
+  width: 25px;
+}
+
+.width-4 {
+  width: 33.3333333333px;
+}
+
+.width-5 {
+  width: 41.6666666667px;
+}
+
+.width-6 {
+  width: 50px;
+}
+
+.width-7 {
+  width: 58.3333333333px;
+}
+
+.width-8 {
+  width: 66.6666666667px;
+}
+
+.width-9 {
+  width: 75px;
+}
+
+.width-10 {
+  width: 83.3333333333px;
+}
+
+.width-11 {
+  width: 91.6666666667px;
+}
+
+.width-12 {
+  width: 100px;
+}
+
+@keyframes move {
+  10% {
+    background-color: rgb(198, 132, 131);
+  }
+  20% {
+    background-color: rgb(209, 216, 145);
+  }
+  30% {
+    background-color: rgb(199, 36, 29);
+  }
+  40% {
+    background-color: rgb(60, 156, 122);
+  }
+  50% {
+    background-color: rgb(86, 153, 96);
+  }
+  60% {
+    background-color: rgb(50, 99, 31);
+  }
+  70% {
+    background-color: rgb(31, 67, 83);
+  }
+  80% {
+    background-color: rgb(101, 46, 173);
+  }
+  90% {
+    background-color: rgb(189, 157, 56);
+  }
+  100% {
+    background-color: rgb(117, 81, 139);
+  }
+}
+.facebook {
+  background-color: blue;
+}
+
+.youtube {
+  background-color: red;
+}
+
+.github {
+  background-color: black;
+}
+
+.text-red {
+  color: red;
+}
+
+.bg-red {
+  background-color: red;
+}
+
+.text-green {
+  color: green;
+}
+
+.bg-green {
+  background-color: green;
+}
+
+.text-black {
+  color: black;
+}
+
+.bg-black {
+  background-color: black;
+}
+
+.width-1 {
+  width: 100px;
+}
+
+.width-2 {
+  width: 200px;
+}
+
+.width-3 {
+  width: 300px;
+}
+
+.width-4 {
+  width: 400px;
+}
+
+.width-5 {
+  width: 500px;
+}
+
+.width-6 {
+  width: 600px;
+}
+
+.width-7 {
+  width: 700px;
+}
+
+.width-8 {
+  width: 800px;
+}
+
+.width-9 {
+  width: 900px;
+}
+
+.width-10 {
+  width: 1000px;
+}/*# sourceMappingURL=style.css.map */
